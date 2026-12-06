@@ -1,0 +1,28 @@
+{
+  "base_url": "http://127.0.0.1:8101",
+  "login": {
+    "path": "/api/login",
+    "session_path": "/api/session",
+    "username_field": "username",
+    "password_field": "password",
+    "csrf_session_key": "",
+    "csrf_header": "X-CSRF-Token"
+  },
+  "language": {"storage_key": "demo-lang", "languages": ["en", "es"], "member_attr": "data-lang"},
+  "viewports": {
+    "mobile": {"width": 390, "height": 844},
+    "desktop": {"width": 1440, "height": 900}
+  },
+  "pages": ["/", "/orders", "/reports", "/settings"],
+  "roles": [
+    {"name": "admin",   "username_env": "PARITY_ADMIN_USER",   "password_env": "PARITY_ADMIN_PASSWORD"},
+    {"name": "manager", "username_env": "PARITY_MANAGER_USER", "password_env": "PARITY_MANAGER_PASSWORD"},
+    {"name": "driver",  "username_env": "PARITY_DRIVER_USER",  "password_env": "PARITY_DRIVER_PASSWORD"}
+  ],
+  "api_path_prefix": "/api/",
+  "read_only_post_allowlist": ["login", "logout"],
+  "ignore_selectors": ["[data-shell-toggle]"],
+  "mobile_open_nav_selector": "[data-shell-toggle]",
+  "settle_ms": 250,
+  "repeat": 2
+}

@@ -1,0 +1,2 @@
+# Only the parity checker needs a browser. releasekit and the demo app are standard library only.
+playwright>=1.40

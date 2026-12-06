@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.env
+captures/
+runs/
+*.zip
+plan.json
+baseline.json
+report.json
+STATUS.md
+.DS_Store

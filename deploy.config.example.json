@@ -1,0 +1,5 @@
+{
+  "allow_prefixes": ["app/", "public/"],
+  "allow_extensions": [".php", ".js", ".css", ".html", ".json", ".svg", ".png"],
+  "ignore_globs": ["*.log", "storage/*", "tmp/*"]
+}
